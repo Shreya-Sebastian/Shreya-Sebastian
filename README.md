@@ -29,7 +29,7 @@ My partner and I run a home server with more than ten small web apps on it. We u
 
 The architecture follows one rule. The model only reads and classifies text. Every number, score or ranking is computed in code I can test. Each app asks the model for one narrow thing at a time, and the answer has to fit a fixed schema. A mistake then shows up in one place.
 
-Measuring the apps taught me more than building them. My job agent crawls job sources and scores each posting against my requirements. It looked fine until I built a test set. Of 53 postings that suited me, it had missed 21. I fixed the scoring. Now I write the test set before I change anything.
+Measuring the apps taught me more than building them. My job agent crawls job sources, then scores each posting against my requirements. It looked right until I checked it against 53 entry-level data jobs that were open at the time. It had found 32 of them and missed 21. Half of the misses had a single cause: the agent asked my job board for postings by posting date over the last three days, so a job the board discovered later never arrived. I changed it to ask for what the board had newly seen, then added the sources the check had exposed.
 
 The models run locally on an Ollama server. If a local model is not good enough, the app can call a hosted one, and each app has a monthly budget for that. The apps run in containers behind one reverse proxy with single sign-on. Every app keeps its own data when it is redeployed. A push to main builds the app that changed, deploys it, then runs a health check.
 
