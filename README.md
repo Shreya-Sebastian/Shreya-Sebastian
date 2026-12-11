@@ -25,7 +25,7 @@ I classified pollen from whole microscope image stacks with 3D CNNs in PyTorch, 
 
 ## Built for daily use
 
-My partner and I run a home server with more than ten small web apps on it. We use them every day. Each app came out of a problem I had: cooking from whatever was in the fridge, keeping up with new papers in our fields, tracking my job search.
+My partner and I run a home server with more than ten small web apps on it. We use them every day. Each app came out of a problem I had: cooking from whatever was in the fridge, keeping up with what we want to read or watch, tracking my job search.
 
 The architecture follows one rule. The model only reads and classifies text. Every number, score or ranking is computed in code I can test. Each app asks the model for one narrow thing at a time, and the answer has to fit a fixed schema. A mistake then shows up in one place.
 
