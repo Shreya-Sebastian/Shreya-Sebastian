@@ -11,7 +11,7 @@ A job board for the Dutch tech market. It reads employer career sites and pulls 
 Moneytrail reads the CSV exports of four Dutch banks and works out who each payment went to. Bank statements name the same shop in many different ways, so most of the work is in the matching. Some shops trade under a holding company, and no rule can match those. For those I built an agent that runs on a local model. It calls five tools, then gives a name, a category and the evidence it used. It says unknown when the evidence is missing. It also rejects any name that no tool returned. I compared three methods on a held-out synthetic world: the rules, the same model without tools, and the agent.
 
 **[RetroSTC-Net](https://github.com/Shreya-Sebastian/RetroSTC-Net)**
-In the brain, an event after learning can decide whether that learning lasts. I built a version of that idea for neural networks: a later event consolidates recent weight changes. A log records which event kept which learning, and deletion experiments test how well the log holds up. I compared the method with EWC and Synaptic Intelligence on Split-MNIST. PyTorch, MIT licence.
+In the brain, an event after learning can decide whether that learning lasts. I built a version of that idea for neural networks: a later event consolidates recent weight changes. A log records which event kept which learning, and deletion experiments test how well the log holds up. I compared the method with EWC and Synaptic Intelligence on Split-MNIST. It reaches the level of EWC, and it does not beat Synaptic Intelligence. PyTorch, MIT licence.
 
 ## Research
 
@@ -19,7 +19,7 @@ In the brain, an event after learning can decide whether that learning lasts. I 
 I fused indoor positioning data with audio recorded in an inclusive preschool. Clustering found the activities that make up a school day. Mixed-effects models then compared the two groups of children inside each activity: those with hearing loss and their typically hearing peers.
 
 **[BSc thesis](https://github.com/Shreya-Sebastian/3D_ConvNN_Pollen_Classification)**
-I classified pollen from whole microscope image stacks with 3D CNNs in PyTorch, instead of from a flat projection. On about 600 stacks a ResNet3D reached 96.7% test accuracy. Pretraining on video raised that to 98.3%.
+I classified pollen from whole microscope image stacks with 3D CNNs in PyTorch, instead of from a flat projection. On about 600 stacks a ResNet3D reached 96.7% test accuracy. Pretraining on video raised that to 98.3%. The test set held about 60 stacks, so I read both numbers as indicative.
 
 **Earlier work:** a [reproduction of an underwater image enhancement paper](https://github.com/Shreya-Sebastian/Deep_Learning_Reproduction_Project) and a [fault-tolerant sensor data ingestion pipeline](https://github.com/Shreya-Sebastian/Software_Architecture_PoC) on RabbitMQ.
 
