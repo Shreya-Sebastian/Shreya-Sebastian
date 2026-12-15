@@ -33,8 +33,8 @@ Measurement has taught more than building. The job agent crawls job sources, the
 
 The models run locally on an Ollama server. Where a local model is not good enough, an app can call a hosted one within a monthly budget. The apps run in containers behind one reverse proxy with single sign-on. Each app keeps its own data across deploys. A push to main builds the app that changed, deploys it, then runs a health check.
 
-The server is private, so the [write-up](https://shreya-sebastian.github.io/projects/homelab/) includes the architecture diagram.
+The server is private, so the [write-up](https://shreyasebastian.com/projects/homelab/) includes the architecture diagram.
 
 ## Contact
 
-[Portfolio](https://shreya-sebastian.github.io) · [shreyaseb@gmail.com](mailto:shreyaseb@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shreya-sebastian)
+[Portfolio](https://shreyasebastian.com) · [shreyaseb@gmail.com](mailto:shreyaseb@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shreya-sebastian)
