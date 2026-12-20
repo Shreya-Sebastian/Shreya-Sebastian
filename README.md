@@ -7,7 +7,7 @@ ML and data engineer based in the Netherlands. MSc Computer Science (Artificial 
 **[Tech Jobs Radar](https://github.com/Shreya-Sebastian/JobRadar)** (live at **[techjobsradar.nl](https://techjobsradar.nl)**)
 A job board for the Dutch tech market. It reads employer career sites and pulls fields out of each posting: the skills, the seniority, the language a role asks for. Every change to the extraction rules has to pass a fixed evaluation set in CI before it ships. Built with FastAPI, Postgres and Redis workers. It first ran on Kubernetes on AWS, then moved to a server I host myself.
 
-**[Process mining my own job search](https://github.com/Shreya-Sebastian/job-search-analytics)**
+**[Job search process mining](https://github.com/Shreya-Sebastian/job-search-analytics)**
 Eight months of my own job search as an event log: dbt and DuckDB build the tables under 16 tests, then PM4Py discovers how an application actually moves. A quality gate recomputes every number in the write-up, so the prose cannot drift from the data. The tested headline: the roles that fitted best replied the least (48% against 91%, p = 0.02).
 
 **[Domain-structured propensity](https://github.com/Shreya-Sebastian/domain-structured-propensity)**
