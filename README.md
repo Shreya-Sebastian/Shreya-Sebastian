@@ -34,7 +34,7 @@ The architecture follows one rule. The model only reads and classifies text. Eve
 
 Measurement has taught more than building. The job agent crawls job sources, then scores each posting against a written set of requirements. A check against 53 entry-level data jobs that were open at the time found 32 of them, missing 21. Half of the misses had a single cause: the agent asked the job board for postings by posting date over the last three days, so a job the board discovered later never arrived. The fix was to ask instead for what the board had newly seen, then to add the sources the check had exposed.
 
-The models run locally on an Ollama server. Where a local model is not good enough, an app can call a hosted one within a monthly budget. The apps run in containers behind one reverse proxy with single sign-on. Each app keeps its own data across deploys. A push to main builds the app that changed, deploys it, then runs a health check.
+The models run locally on an Ollama server. The apps run in containers behind one reverse proxy with single sign-on. Each app keeps its own data across deploys. A push to main builds the app that changed, deploys it, then runs a health check.
 
 The server is private, so the [write-up](https://shreyasebastian.com/projects/homelab/) includes the architecture diagram.
 
